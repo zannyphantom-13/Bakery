@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Now | Lagos Loaf</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@400;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container">
+            <a href="index.html" class="logo">Lagos Loaf</a>
+            <button class="mobile-toggle" aria-label="Toggle Navigation">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="booking.html">Book Sax</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <a href="order.html" class="cta-button">Order Now</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="order-section" style="padding: 4rem 0;">
+            <div class="container">
+                <h2
+                    style="text-align: center; font-family: var(--font-heading); font-size: 2.5rem; margin-bottom: 2rem;">
+                    Place Your Order</h2>
+                <div
+                    style="max-width: 600px; margin: 0 auto; background: white; padding: 2rem; border-radius: 10px; box-shadow: var(--shadow-md);">
+                    <form>
+                        <div style="margin-bottom: 1.5rem;">
+                            <label style="display: block; margin-bottom: 0.5rem; font-weight: 600;">Full Name</label>
+                            <input type="text" required
+                                style="width: 100%; padding: 0.8rem; border: 1px solid #ccc; border-radius: 5px;">
+                        </div>
+                        <div style="margin-bottom: 1.5rem;">
+                            <label style="display: block; margin-bottom: 0.5rem; font-weight: 600;">Phone Number</label>
+                            <input type="tel" required
+                                style="width: 100%; padding: 0.8rem; border: 1px solid #ccc; border-radius: 5px;">
+                        </div>
+
+                        <div style="margin-bottom: 1.5rem;">
+                            <label style="display: block; margin-bottom: 0.5rem; font-weight: 600;">Address</label>
+                            <textarea rows="2" required
+                                style="width: 100%; padding: 0.8rem; border: 1px solid #ccc; border-radius: 5px;"></textarea>
+                        </div>
+
+                        <div style="margin-bottom: 1.5rem;">
+                            <label style="display: block; margin-bottom: 0.5rem; font-weight: 600;">Your Order</label>
+                            <p style="font-size: 0.9rem; color: #666; margin-bottom: 0.5rem;">Select items to add to
+                                your basket:</p>
+
+                            <div
+                                style="display: flex; justify-content: space-between; margin-bottom: 0.5rem; border-bottom: 1px solid #eee; padding-bottom: 0.5rem;">
+                                <span>Agege Bread (₦1,200)</span>
+                                <input type="number" min="0" placeholder="Qty" style="width: 60px; padding: 0.2rem;">
+                            </div>
+                            <div
+                                style="display: flex; justify-content: space-between; margin-bottom: 0.5rem; border-bottom: 1px solid #eee; padding-bottom: 0.5rem;">
+                                <span>Meat Pie (₦1,500)</span>
+                                <input type="number" min="0" placeholder="Qty" style="width: 60px; padding: 0.2rem;">
+                            </div>
+                            <div
+                                style="display: flex; justify-content: space-between; margin-bottom: 0.5rem; border-bottom: 1px solid #eee; padding-bottom: 0.5rem;">
+                                <span>Puff Puff Box (₦1,000)</span>
+                                <input type="number" min="0" placeholder="Qty" style="width: 60px; padding: 0.2rem;">
+                            </div>
+                        </div>
+
+                        <button type="submit" class="cta-button"
+                            style="width: 100%; font-size: 1.1rem;">Checkout</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2024 Lagos Loaf. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+</body>
+
+</html>
